@@ -1,0 +1,9 @@
+project link:
+https://9000-firebase-studio-1764231290201.cluster-mwsteha33jfdowtvzffztbjcj6.cloudworkstations.dev
+project description:
+Ethics, privacy, and compliance
+- Consent-first design: Clear user choices for data sharing and public visibility.  
+- Minimal PII: Name, phone/email optional; location precise only when necessary.  
+- Sensitive reports: Mask identities for health/safety categories; controlled access.  
+- Accessibility: WCAG-compliant UI; multilingual support (Kannada, English, Hindi).  
+- Food safety: Time/temperature windows, partner compliance attestations, audit logs
